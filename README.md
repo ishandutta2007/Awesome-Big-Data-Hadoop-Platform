@@ -176,7 +176,12 @@ Below is a detailed comparison of commercial managed Big Data, Hadoop, and Data 
 
 ## 💖 Support
 
-If you find this repository helpful, please consider giving it a ⭐ on GitHub!
+Thank you for exploring **Awesome Big Data & Hadoop Platform**! 🙏 If you find this repository helpful, please consider:
+
+- ⭐ **Starring** the repository on GitHub
+- 🍴 **Forking** it to customize or contribute
+- 📢 **Sharing** it with your team and the data engineering community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance and curation!
 
 ---
 
