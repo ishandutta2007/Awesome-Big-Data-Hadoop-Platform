@@ -1,28 +1,15 @@
-# Awesome-Big-Data-Hadoop-Platform
-
-## Top Big Data & Hadoop Platform Ecosystem
-
-
-
 <div align="center">
 
+<img src="assets/banner.svg" alt="Awesome Big Data &amp; Hadoop Platform Banner" width="100%" />
 
+<br/><br/>
 
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![Awesome](https://awesome.re)](https://github.com)
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Big-Data-Hadoop-Platform?style=flat-square)](https://github.com/ishandutta2007/Awesome-Big-Data-Hadoop-Platform/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Big-Data-Hadoop-Platform?style=flat-square)](https://github.com/ishandutta2007/Awesome-Big-Data-Hadoop-Platform/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -116,9 +103,7 @@ This repository tracks the end-to-end big data and Hadoop ecosystem:
 
 ## 📊 Sector Overview & Market Dynamics
 
-
-
-> The global Big Data and Data Lakehouse platform market exceeds **$70 billion** annually and is defined by the rapid modernization of on-premise **Hadoop** estates into **cloud-native and hybrid lakehouses**. Hyperscalers (**Amazon EMR**, **Google Cloud Dataproc**, **Azure HDInsight**, **Oracle Big Data Service**) and **Cloudera Data Platform (CDP)** provide direct lift-and-shift and hybrid upgrades for `HDFS`/`Hive`/`Spark` workloads, while **Databricks**, **Snowflake**, **Starburst**, and **Dremio** lead the open-table-format (`Apache Iceberg` & `Delta Lake`) lakehouse wave.
+> 🌐 **Market Size & Concentration:** The global Big Data and Data Lakehouse platform market exceeds **$70 billion** annually and is **moderately concentrated** at the infrastructure and lakehouse layer—where cloud hyperscalers (**AWS**, **Microsoft Azure**, **Google Cloud**, **Oracle**) alongside **Databricks** and **Snowflake** capture the majority of enterprise spend—while remaining **highly fragmented** across specialized open-source query engines, streaming brokers, and table-format tooling. As enterprises modernize on-premise **Hadoop** estates (`HDFS`, `Hive`, `Spark`) into **cloud-native and hybrid lakehouses** (`Apache Iceberg`, `Delta Lake`), open standards increasingly decouple storage from compute.
 
 
 
@@ -151,3 +136,56 @@ Below is a detailed comparison of commercial managed Big Data, Hadoop, and Data 
 | **[Snowflake](https://snowflake.com)** | **~$55B+ Market Cap** (NYSE: SNOW; $3.6B+ annual revenue) | ❄️ Cloud data warehouse and lakehouse platform supporting external and Snowflake-managed **Apache Iceberg** tables, **Snowpark** (Spark-compatible API), and multi-cloud sharing. | SQL, Snowpark (Python/Java/Scala), Apache Iceberg, Parquet | **Consumption-based credits** (Starts **~$2.00–$4.00 per Snowflake Credit** + cloud storage pass-through) | **$400 in free credits for 30 days** with full Iceberg & Snowpark access |
 
 | **[Confluent Cloud](https://confluent.io)** | **~$8B+ Market Cap** (NASDAQ: CFLT; $960M+ annual revenue) | 🔄 Cloud-native data streaming platform built around **Apache Kafka**, **Apache Flink**, and **Tableflow** (materializing Kafka streams directly into **Apache Iceberg** & **Delta Lake**). | Apache Kafka, Apache Flink, Kafka Connect, Iceberg, Delta Lake | **Pay-as-you-go usage** (Basic clusters from **~$0.00** idle; Dedicated clusters from **~$1.50/hr**) | **$400 in free credits for 30 days** + free Basic tier quota |
+
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### 🏆 Top Open-Source Repositories (Ranked by Stars)
+
+| Repository | Stars | Category | Description |
+|:---|:---|:---|:---|
+| **[minio/minio](https://github.com/minio/minio)** | [![GitHub stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers) | 🗄️ Object Storage | High-performance, S3-compatible object storage for cloud-native data lakes and AI/ML workloads. |
+| **[ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)** | [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers) | ⚡ OLAP Database | Column-oriented real-time analytics DBMS for petabyte-scale SQL queries. |
+| **[apache/spark](https://github.com/apache/spark)** | [![GitHub stars](https://img.shields.io/github/stars/apache/spark?style=social&color=white)](https://github.com/apache/spark/stargazers) | 🔥 Distributed Compute | Unified analytics engine for large-scale data processing, SQL, streaming, and ML. |
+| **[apache/kafka](https://github.com/apache/kafka)** | [![GitHub stars](https://img.shields.io/github/stars/apache/kafka?style=social&color=white)](https://github.com/apache/kafka/stargazers) | 🔄 Event Streaming | Distributed event streaming platform for high-throughput data pipelines and integration. |
+| **[apache/flink](https://github.com/apache/flink)** | [![GitHub stars](https://img.shields.io/github/stars/apache/flink?style=social&color=white)](https://github.com/apache/flink/stargazers) | 🌊 Stream Processing | Stateful computations over unbounded and bounded data streams at scale. |
+| **[prestodb/presto](https://github.com/prestodb/presto)** | [![GitHub stars](https://img.shields.io/github/stars/prestodb/presto?style=social&color=white)](https://github.com/prestodb/presto/stargazers) | 🔍 SQL Query Engine | Distributed SQL query engine for interactive analytics across heterogeneous data sources. |
+| **[apache/doris](https://github.com/apache/doris)** | [![GitHub stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers) | 📊 MPP Analytical DB | Easy-to-use, high-performance, real-time analytical database based on MPP architecture. |
+| **[apache/hadoop](https://github.com/apache/hadoop)** | [![GitHub stars](https://img.shields.io/github/stars/apache/hadoop?style=social&color=white)](https://github.com/apache/hadoop/stargazers) | 🐘 Core Hadoop | Foundational distributed storage (`HDFS`) and resource management (`YARN`) framework. |
+| **[trinodb/trino](https://github.com/trinodb/trino)** | [![GitHub stars](https://img.shields.io/github/stars/trinodb/trino?style=social&color=white)](https://github.com/trinodb/trino/stargazers) | 🚀 Federated SQL | Fast distributed SQL query engine for big data analytics and data lakehouse federation. |
+| **[StarRocks/starrocks](https://github.com/StarRocks/starrocks)** | [![GitHub stars](https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white)](https://github.com/StarRocks/starrocks/stargazers) | ⭐ Lakehouse OLAP | Next-generation sub-second MPP OLAP database for real-time and lakehouse analytics. |
+| **[apache/cassandra](https://github.com/apache/cassandra)** | [![GitHub stars](https://img.shields.io/github/stars/apache/cassandra?style=social&color=white)](https://github.com/apache/cassandra/stargazers) | 🗃️ NoSQL Database | Highly scalable, distributed wide-column NoSQL database designed for high availability. |
+| **[apache/iceberg](https://github.com/apache/iceberg)** | [![GitHub stars](https://img.shields.io/github/stars/apache/iceberg?style=social&color=white)](https://github.com/apache/iceberg/stargazers) | 🧊 Open Table Format | High-performance open table format for huge analytic datasets with ACID transactions. |
+| **[delta-io/delta](https://github.com/delta-io/delta)** | [![GitHub stars](https://img.shields.io/github/stars/delta-io/delta?style=social&color=white)](https://github.com/delta-io/delta/stargazers) | 🔺 Open Table Format | Open-source storage framework enabling Lakehouse architectures with ACID guarantees. |
+| **[apache/hudi](https://github.com/apache/hudi)** | [![GitHub stars](https://img.shields.io/github/stars/apache/hudi?style=social&color=white)](https://github.com/apache/hudi/stargazers) | ⚡ Data Lakehouse | Transactional data lake platform bringing stream processing and incremental updates to lakes. |
+| **[apache/nifi](https://github.com/apache/nifi)** | [![GitHub stars](https://img.shields.io/github/stars/apache/nifi?style=social&color=white)](https://github.com/apache/nifi/stargazers) | 🔀 Data Ingestion | Easy-to-use, powerful, and reliable system to process and distribute data. |
+| **[apache/hive](https://github.com/apache/hive)** | [![GitHub stars](https://img.shields.io/github/stars/apache/hive?style=social&color=white)](https://github.com/apache/hive/stargazers) | 🐝 Data Warehouse | Fault-tolerant distributed data warehouse system for querying large datasets in Hadoop. |
+| **[apache/hbase](https://github.com/apache/hbase)** | [![GitHub stars](https://img.shields.io/github/stars/apache/hbase?style=social&color=white)](https://github.com/apache/hbase/stargazers) | 📦 Wide-Column Store | Distributed, scalable, big data store modeled after Google's Bigtable on HDFS. |
+| **[unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog)** | [![GitHub stars](https://img.shields.io/github/stars/unitycatalog/unitycatalog?style=social&color=white)](https://github.com/unitycatalog/unitycatalog/stargazers) | 📚 Open Catalog | Open, multi-modal catalog for data & AI across formats like Delta Lake and Iceberg. |
+| **[apache/polaris](https://github.com/apache/polaris)** | [![GitHub stars](https://img.shields.io/github/stars/apache/polaris?style=social&color=white)](https://github.com/apache/polaris/stargazers) | 🧭 Iceberg Catalog | Open-source, interoperable catalog for Apache Iceberg built on the Iceberg REST spec. |
+| **[apache/ranger](https://github.com/apache/ranger)** | [![GitHub stars](https://img.shields.io/github/stars/apache/ranger?style=social&color=white)](https://github.com/apache/ranger/stargazers) | 🛡️ Data Governance | Framework to enable, monitor, and manage comprehensive data security across Hadoop. |
+
+---
+
+## 📈 Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Big-Data-Hadoop-Platform&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Big-Data-Hadoop-Platform&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+If you find this repository helpful, please consider giving it a ⭐ on GitHub!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, valuations, and star counts are subject to change. Always verify official vendor documentation for the latest figures.
